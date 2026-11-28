@@ -1,0 +1,294 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maniformis | Vyni D Codex</title>
+
+<style>
+body {
+  background: #123f30;
+  color: white;
+  font-family: Georgia, serif;
+  text-align: center;
+  padding: 30px 15px;
+  margin: 0;
+}
+h1 {
+  color: gold;
+  font-size: 48px;
+  overflow-wrap: anywhere;
+}
+h2 {
+  color: #8fd3ff;
+}
+.spell-box {
+  background: #222;
+  border: 2px solid #d4af37;
+  border-radius: 15px;
+  padding: 20px;
+  margin: 20px auto;
+  max-width: 850px;
+  line-height: 1.7;
+}
+ul, ol {
+  text-align: left;
+  max-width: 650px;
+  margin: auto;
+}
+li {
+  margin: 10px 0;
+}
+a {
+  color: #00d4ff;
+  font-size: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<h1>⚜️ MANIFORMIS</h1>
+<h2>The Spell of Mannequin Transformation</h2>
+<h3>Book of Brohmu</h3>
+<p>Official Vyni D Codex Spell</p>
+
+<div class="spell-box">
+<h2>Purpose</h2>
+
+<p>
+Maniformis transforms mannequins,
+placeholder figures, and visual
+staging references into established
+characters.
+</p>
+
+<p>
+The spell uses official character
+references to reconstruct the
+character while preserving the
+intended pose, positioning,
+action, and composition of the
+original image.
+</p>
+
+<p>
+The mannequin determines the staging.
+The character reference determines
+the appearance.
+</p>
+</div>
+
+<div class="spell-box">
+<h2>Invocation</h2>
+
+<p>
+<strong>Maniformis + Character Name</strong>
+</p>
+
+<p>
+Provide the mannequin image and
+the official character reference.
+</p>
+
+<h2>Reinforced Invocation</h2>
+
+<p>
+<strong>Maniformis Mü + Character Name</strong>
+</p>
+
+<p>
+Consult the official Vyni D Codex
+to retrieve and reinforce the
+Maniformis transformation protocol.
+</p>
+</div>
+
+<div class="spell-box">
+<h2>Required References</h2>
+
+<ul>
+<li>Mannequin or placeholder image.</li>
+
+<li>Official character reference
+or character sheet.</li>
+
+<li>Character identification when
+multiple characters are present.</li>
+
+<li>Additional instructions when
+specific changes are required.</li>
+</ul>
+</div>
+
+<div class="spell-box">
+<h2>Transformation Protocol</h2>
+
+<ol>
+<li>Identify the mannequin or
+placeholder figure.</li>
+
+<li>Identify the character intended
+to replace the mannequin.</li>
+
+<li>Analyze the mannequin's pose,
+position, orientation, and action.</li>
+
+<li>Analyze the camera angle,
+perspective, framing, and composition.</li>
+
+<li>Examine the official character
+reference.</li>
+
+<li>Reconstruct the character's
+facial features, hairstyle,
+skin tone, clothing, accessories,
+and anatomical proportions.</li>
+
+<li>Adapt the character to the
+mannequin's intended pose.</li>
+
+<li>Integrate the character into
+the original scene.</li>
+
+<li>Preserve artistic style,
+lighting, and visual continuity.</li>
+
+<li>Verify character consistency
+before completing the transformation.</li>
+</ol>
+</div>
+
+<div class="spell-box">
+<h2>Multiple Character Transformation</h2>
+
+<p>
+Maniformis may be applied to multiple
+mannequins within a single composition.
+</p>
+
+<p>
+Each mannequin must be associated
+with its intended character.
+</p>
+
+<ul>
+<li>Preserve individual character identities.</li>
+
+<li>Maintain accurate relative heights.</li>
+
+<li>Preserve established body proportions.</li>
+
+<li>Maintain character positioning.</li>
+
+<li>Preserve interactions between characters.</li>
+
+<li>Avoid transferring clothing,
+facial features, or accessories
+between characters.</li>
+</ul>
+</div>
+
+<div class="spell-box">
+<h2>Preservation Rules</h2>
+
+<ul>
+<li>Preserve the intended pose and action.</li>
+
+<li>Preserve camera angles and perspective.</li>
+
+<li>Preserve the original composition.</li>
+
+<li>Preserve backgrounds and environmental details.</li>
+
+<li>Preserve official character designs.</li>
+
+<li>Maintain accurate skin tones.</li>
+
+<li>Maintain established character heights
+and body proportions.</li>
+
+<li>Do not copy incorrect mannequin
+proportions when they conflict with
+the official character design.</li>
+
+<li>Do not redesign established characters.</li>
+
+<li>Do not alter unrelated characters
+or objects without instruction.</li>
+
+<li>Prioritize explicit user instructions.</li>
+</ul>
+</div>
+
+<div class="spell-box">
+<h2>Related Spells</h2>
+
+<p>
+<a href="mu.html">Mü</a>
+<br>
+Retrieves and reinforces official
+Codex knowledge.
+</p>
+
+<p>
+<a href="differentation.html">Differentation</a>
+<br>
+Identifies differences between
+artwork and official character references.
+</p>
+
+<p>
+<a href="fixus.html">Fixus</a>
+<br>
+Applies targeted character corrections.
+</p>
+
+<p>
+<a href="improblehn.html">Impröblehn</a>
+<br>
+Supports image problem identification
+and correction planning.
+</p>
+
+<p>
+<a href="charalock.html">Charalock</a>
+<br>
+Supports character design preservation.
+</p>
+</div>
+
+<div class="spell-box">
+<h2>Default Output</h2>
+
+<p>
+A completed image in which the
+designated mannequins or placeholder
+figures have been transformed into
+their intended characters while
+preserving the original staging
+and artistic continuity.
+</p>
+</div>
+
+<div class="spell-box">
+<h2>Transformation Principle</h2>
+
+<p>
+The mannequin provides the form.
+The reference provides the identity.
+Maniformis unites the two.
+</p>
+
+<h2>Form. Identity. Transformation.</h2>
+</div>
+
+<p>
+<a href="brohmu.html">
+← Return to the Book of Brohmu
+</a>
+</p>
+
+</body>
+</html>
